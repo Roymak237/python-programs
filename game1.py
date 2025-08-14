@@ -1,20 +1,24 @@
 import pygame
-
 from pygame.locals import *
 
-pygame.init
+# Initialize Pygame
+pygame.init()
 
-screen = pygame.display.set_mode((900,700))
-pygame.display.set_caption("my game app")
+# Create a resizable window
+screen = pygame.display.set_mode((900, 700), pygame.RESIZABLE)
+pygame.display.set_caption("My Game App")
 
-clock= pygame.time.Clock()
-running=True
+clock = pygame.time.Clock()
+running = True
+
 while running:
-    screen.fill((200, 0, 0))
+    screen.fill((200, 0, 0))  # Fill the background with red
+
     for event in pygame.event.get():
         if event.type == QUIT:
-            running= False
+            running = False
 
-    pygame.display.update
+    pygame.display.update()
     clock.tick(60)
+
 pygame.quit()
